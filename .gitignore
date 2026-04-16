@@ -1,0 +1,8 @@
+dist/
+build/
+*.log
+hs_err_pid*
+replay_pid*
+nbproject/private/
+generated-sources/
+depcache/
